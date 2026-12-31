@@ -1,2 +1,1 @@
-https://vod.gdtv.cn/m3u8/202612/179855338531.m3u8,https://vod.gdtv.cn/m3u8/202612/179855338531.m3u8
-https://vod.gdtv.cn/m3u8/202612/179854774078.m3u8,https://vod.gdtv.cn/m3u8/202612/179854774078.m3u8
+https://vod.gdtv.cn/m3u8/202612/179863423836.m3u8,https://vod.gdtv.cn/m3u8/202612/179863423836.m3u8
